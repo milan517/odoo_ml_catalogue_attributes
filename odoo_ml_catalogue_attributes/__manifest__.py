@@ -3,7 +3,7 @@
     'version': '19.0.1.0.0',
     'category': 'Website',
     'summary': 'Control attribute visibility in the product catalogue',
-    'author': 'Milan Lemaire',
+    'author': 'Djema Consulting',
     'website': '',
     'depends': [
         'product',
