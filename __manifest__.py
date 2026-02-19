@@ -13,6 +13,8 @@
         'views/product_attribute_views.xml',
         'views/product_attribute_catalogue.xml',
     ],
+    'price': 75.00,
+    'currency': 'EUR',
     'installable': True,
     'application': False,
     'auto_install': False,
