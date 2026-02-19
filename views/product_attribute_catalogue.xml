@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="products_item_inherit_attributes" inherit_id="website_sale.products_item" name="Show Attributes in Catalogue">
+        <xpath expr="//*[contains(@class, 'product_price')]" position="before">
+            <div class="product_attributes_simple mt-1 small text-muted">
+                <t t-foreach="product.attribute_line_ids" t-as="line">
+                    <t t-if="line.attribute_id.in_catalogue">
+                        <span class="attribute_item">
+                            <t t-if="line.attribute_id.show_attribute_name"><t t-esc="line.attribute_id.name"/>: </t>
+                            <t t-foreach="line.value_ids" t-as="value">
+                                <t t-esc="value.name"/><t t-if="not value_last">, </t>
+                            </t>
+                        </span>
+                        <br/>
+                    </t>
+                </t>
+            </div>
+        </xpath>
+    </template>
+</odoo>
